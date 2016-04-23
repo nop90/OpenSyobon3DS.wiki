@@ -1,2 +1,2 @@
-## Open Syobon 3DS V1.0
+# Open Syobon 3DS V1.0
 
