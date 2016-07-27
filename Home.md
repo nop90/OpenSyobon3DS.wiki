@@ -2,7 +2,7 @@
 (Please download the release from the Releases section)
 
 - Fixed blurred text caused by SFTDLib (used workaround found on Xerpi github)
-- Added sprites for ceiling spikes, previously draws as white lines 
+- Added sprites for ceiling spikes, previously drawn as white lines 
 - Changed two level icons with better images
 - Added touch controls for level selection in menu and to retry level/quit level in game
 
