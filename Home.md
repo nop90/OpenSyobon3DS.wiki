@@ -1,3 +1,11 @@
+### Open Syobon 3DS v1.2
+(Please download the release from the Releases section)
+
+- Fixed blurred text caused by SFTDLib (used workaround found on Xerpi github)
+- Added sprites for ceiling spikes, previously draws as white lines 
+- Changed two level icons with better images
+- Added touch controls for level selection in menu and to retry level/quit level in game
+
 ### Open Syobon 3DS v1.1
 [OpenSyobon3DS v1.1](http://github.com/nop90/OpenSyobon3DS/wiki/OpenSyobon3DS_v1.1.zip)
 
